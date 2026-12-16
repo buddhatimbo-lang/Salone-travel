@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Discover beautiful places, beaches, nature and culture in Sierra Leone with Salone Travel Planner.">
+    <title>Salone Travel Planner | Home</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a class="brand" href="index.html"><span class="dot"
+                style="display:inline-block;width:16px;height:16px;border-radius:50%;background:#F28C28;margin-right:8px;box-shadow:0 0 6px 2px rgba(242,140,40,0.55);"></span>Salone
+            Travel Planner</a>
+
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"
+            aria-controls="main-nav">☰</button>
+
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+            <a class="active" href="index.html" aria-current="page">Home</a>
+            <a href="#places">Places</a>
+            <a href="plan.html">Plan</a>
+            <a href="about.html">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">WELCOME TO SIERRA LEONE</p>
+
+                <h1>Discover the beauty of Sierra Leone</h1>
+
+                <p class="hero-text">
+                    Explore beautiful beaches, discover amazing places and experience the culture of Sierra Leone. Your
+                    next adventure starts here.
+                </p>
+
+                <a class="button button-orange" href="plan.html">
+                    Plan your trip <span aria-hidden="true">→</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="places-section section-wrap" id="places">
+
+            <div class="section-heading">
+                <p class="eyebrow eyebrow-teal">EXPLORE SALONE</p>
+                <h2>Featured places</h2>
+                <p>Choose a category and discover some of Sierra Leone's beautiful destinations.</p>
+            </div>
+
+            <div class="filter-row" role="group" aria-label="Filter places">
+                <button class="filter-chip active" type="button" data-filter="all" aria-pressed="true">All</button>
+                <button class="filter-chip" type="button" data-filter="beaches" aria-pressed="false">Beaches</button>
+                <button class="filter-chip" type="button" data-filter="nature" aria-pressed="false">Nature</button>
+                <button class="filter-chip" type="button" data-filter="culture" aria-pressed="false">Culture</button>
+            </div>
+
+            <div class="place-grid">
+
+                <article class="place-card" data-category="beaches">
+                    <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1000&q=85"
+                        alt="Ocean waves reaching a sandy beach">
+
+                    <div class="place-card-body">
+                        <span class="place-tag">Beach</span>
+                        <h3>Tokeh Beach</h3>
+                        <p>Enjoy a relaxing coastal escape with beautiful ocean views.</p>
+
+                        <div class="place-card-bottom">
+                            <span class="place-price">Price: Enquire</span>
+                            <a class="button button-small" href="plan.html">Add to trip</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="place-card" data-category="beaches">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=85"
+                        alt="Tropical beach with clear blue water">
+
+                    <div class="place-card-body">
+                        <span class="place-tag">Beach</span>
+                        <h3>River Number Two Beach</h3>
+                        <p>Discover a scenic beach surrounded by natural beauty.</p>
+
+                        <div class="place-card-bottom">
+                            <span class="place-price">Price: Enquire</span>
+                            <a class="button button-small" href="plan.html">Add to trip</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="place-card" data-category="nature">
+                    <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1000&q=85"
+                        alt="Sunlight shining through a green forest">
+
+                    <div class="place-card-body">
+                        <span class="place-tag">Nature</span>
+                        <h3>Tiwai Island</h3>
+                        <p>Explore a beautiful natural setting and discover local wildlife.</p>
+
+                        <div class="place-card-bottom">
+                            <span class="place-price">Price: Enquire</span>
+                            <a class="button button-small" href="plan.html">Add to trip</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="home-note">
+            <div class="section-wrap home-note-inner">
+                <div>
+                    <p class="eyebrow">YOUR NEXT ADVENTURE</p>
+                    <h2>Explore. Discover. Experience.</h2>
+                </div>
+
+                <p>From beautiful coastlines to nature and culture, discover what makes Sierra Leone special.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer" id="contact">
+        <div class="footer-inner">
+
+            <a class="footer-brand" href="index.html">Salone Travel Planner</a>
+
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="index.html">Home</a>
+                <a href="index.html#places">Places</a>
+                <a href="plan.html">Plan</a>
+                <a href="about.html">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <p class="copyright">© 2026 Salone Travel Planner</p>
+
+            <div class="social-links" aria-label="Social media links">
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Facebook">f</a>
+
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Instagram">ig</a>
+
+                <a href="https://www.whatsapp.com/" target="_blank" rel="noopener noreferrer"
+                    aria-label="WhatsApp">W</a>
+            </div>
+
+        </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+
+</body>
+
+</html>
