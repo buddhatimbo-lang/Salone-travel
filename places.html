@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Destinations | Salone Travel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/places-plan.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="index.html"><span class="logo-dot" aria-hidden="true"></span>Salone Travel</a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">&#9776;</button>
+    <nav id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="places.html" aria-current="page">Places</a></li>
+        <li><a href="plan.html">Plan</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="container">
+    <h1>Destinations</h1>
+    <p class="lead">Choose where you want to go and add it to your trip.</p>
+    <div class="chips" role="group" aria-label="Filter destinations">
+      <button class="chip" data-filter="all">All</button>
+      <button class="chip" data-filter="beach">Beaches</button>
+      <button class="chip" data-filter="nature">Nature</button>
+      <button class="chip" data-filter="culture">Culture</button>
+    </div>
+    <p class="trip-bar" id="tripBar" aria-live="polite"></p>
+    <div class="cards" id="cards"></div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <strong class="footer-brand">Salone Travel Planner</strong>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="places.html">Places</a></li>
+        <li><a href="plan.html">Plan</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <small class="footer-copy">&copy; 2026 Salone Travel Planner</small>
+    <div class="social">
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">ig</a>
+      <a href="https://wa.me/23200000000" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">W</a>
+    </div>
+  </div>
+</footer>
+<script src="js/shared-data.js"></script>
+<script src="js/places-page.js"></script>
+</body></html>
