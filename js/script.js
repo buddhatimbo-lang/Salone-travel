@@ -31,7 +31,7 @@ function getTrip() {
 }
 
 function saveTrip(trip) {
-  try { localStorage.setItem('trip', JSON.stringify(trip)); } catch (e) {}
+  try { localStorage.setItem('trip', JSON.stringify(trip)); } catch (e) { }
 }
 
 document.querySelectorAll('[data-add]').forEach((btn) => {
@@ -48,4 +48,8 @@ document.querySelectorAll('[data-add]').forEach((btn) => {
     saveTrip(trip);
     refresh();
   });
+  const chips = document.querySelectorAll("[data-filter]");
+  const cards = document.querySelectorAll("[data-category]");
 });
+
+

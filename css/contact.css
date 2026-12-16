@@ -127,4 +127,10 @@
     .contact-grid {
         grid-template-columns: 1fr 1fr;
     }
+
+    .brand {
+        color: #fff;
+        font-size: 16px;
+        font-weight: 700;
+    }
 }
