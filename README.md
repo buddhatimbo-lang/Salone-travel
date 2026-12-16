@@ -1,4 +1,4 @@
-<img width="1920" height="1365" alt="contact" src="https://github.com/user-attachments/assets/58ec6c74-1732-4efa-af77-3416e64c91c1" />Salone Travel Planner 🌍
+Salone Travel Planner 🌍
 ✈️ Discover Sierra Leone. Plan Your Journey.
 
 Salone Travel Planner is a free travel-planning website that helps visitors discover destinations across Sierra Leone ("Salone") and organise their trips, from exploring places to creating a day-by-day itinerary.
