@@ -1,3 +1,5 @@
+<img width="1920" height="2325" alt="home" src="https://github.com/user-attachments/assets/60d83a5e-f498-4ecb-a079-85bb0131ef75" />
+<img width="1920" height="2325" alt="home" src="https://github.com/user-attachments/assets/7df8aef8-2c2c-46a7-9a02-1d3155f947d5" />
 Salone Travel Planner 🌍
 ✈️ Discover Sierra Leone. Plan Your Journey.
 
@@ -26,8 +28,10 @@ The website has five main pages:
 Add screenshots of the actual working website below.
 
 Home Page
+<img width="1920" height="2325" alt="home" src="https://github.com/user-attachments/assets/27b7c4f9-8d38-4421-86fc-376bddff4922" />
 
-"Home Page" (docs/screenshots/home.png)
+
+
 
 Places Page
 
