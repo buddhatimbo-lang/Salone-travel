@@ -1,119 +1,147 @@
-# Salone-travel# 🌍 Salone Travel Planner
+Salone Travel Planner 🌍
+✈️ Discover Sierra Leone. Plan Your Journey.
 
-> Discover Sierra Leone. Plan your journey.
+Salone Travel Planner is a free travel-planning website that helps visitors discover destinations across Sierra Leone ("Salone") and organise their trips, from exploring places to creating a day-by-day itinerary.
 
-## About the Project
+🌐 Live Website: https://buddhatimbo-lang.github.io/Salone-travel/
 
-Salone Travel Planner is a free travel-planning website designed to help visitors discover destinations across Sierra Leone and organise their trips.
+💻 GitHub Repository: https://github.com/buddhatimbo-lang/Salone-travel
 
-The project aims to make exploring Sierra Leone easier by bringing destination information, trip planning and contact options together in one website.
+---
 
-**Live Website:** https://buddhatimbo-lang.github.io/Salone-travel/
+📌 Project Overview
 
-**GitHub Repository:** https://github.com/buddhatimbo-lang/Salone-travel
+The aim of this project is to make exploring Sierra Leone easier by bringing destination information, trip planning and visitor contact options together in one website.
 
-## Project Objectives
+The website has five main pages:
 
-- Help visitors discover tourist destinations in Sierra Leone.
-- Provide information about different places to visit.
-- Make trip planning easier and more organised.
-- Provide simple navigation between website sections.
-- Allow visitors to contact the project team.
+- Home: Introduces the website and highlights popular destinations.
+- Places: Allows visitors to explore destinations and filter them by category or region.
+- Plan: Helps visitors create an itinerary based on their travel preferences.
+- About: Shares the story and purpose of the project.
+- Contact: Allows visitors to send enquiries.
 
-## Website Pages
+🖥️ Website Preview
 
-The website consists of five main pages:
+Add screenshots of the actual working website below.
 
-| Page | Description |
-|---|---|
-| Home | Introduces the website and highlights destinations. |
-| Places | Allows visitors to explore destinations. |
-| Plan | Helps visitors organise their trips and estimate costs. |
-| About | Provides information about the project. |
-| Contact | Allows visitors to send enquiries. |
+Home Page
 
-## Main Features
+"Home Page" (docs/screenshots/home.png)
 
-- Destination browsing.
-- Destination filtering by category or region.
-- Saving favourite destinations.
-- Trip itinerary generation.
-- Trip preferences including duration, interests, pace and budget.
-- Packing checklist.
-- Print or copy itinerary options.
-- Contact form for visitor enquiries.
+Places Page
 
-## Technologies Used
+"Places Page" (docs/screenshots/places.png)
 
-- HTML5 – Website structure.
-- CSS3 – Styling and responsive layouts.
-- JavaScript – Interactive website functionality.
-- Figma – User interface and wireframe design.
-- GitHub – Source-code management and collaboration.
-- GitHub Pages – Website hosting.
+Trip Planner
 
-## Design Process
+"Plan Page" (docs/screenshots/plan.png)
 
-The project followed a design and development process:
+About Page
 
-1. Identifying the purpose and target users.
-2. Gathering informal feedback.
-3. Planning the website structure.
-4. Creating wireframes.
-5. Designing the user interface in Figma.
-6. Developing the website using HTML, CSS and JavaScript.
-7. Testing and improving the website.
-8. Publishing the project through GitHub Pages.
+"About Page" (docs/screenshots/about.png)
 
-## Testing
+Contact Page
 
-The website is being checked for:
+"Contact Page" (docs/screenshots/contact.png)
 
-- Page loading and browser compatibility.
-- Navigation between pages.
-- Mobile responsiveness.
-- Destination filtering and planning functionality.
-- Contact form submission.
-- General usability.
+⭐ Key Features
 
-A successful contact-form submission has been confirmed through a Formspree email notification.
+- Browse 13 destinations across Sierra Leone.
+- Filter destinations by category or region.
+- Save favourite destinations.
+- Generate a trip itinerary using travel preferences.
+- Consider trip duration, travel month, interests, pace and budget.
+- Use a packing checklist.
+- Print or copy the generated itinerary.
+- Send enquiries through the contact form.
 
-Other test results should be recorded after verification.
+🎨 Design Process
 
-## Team Members
+The project followed a user-centred design and development process:
 
-| Name | Responsibility |
-|---|---|
-| Rashidatu A. M. Kamara | UI/UX Designer |
-| Francess E. Blanshard | Coder A – Home and About |
-| Ibrahim O. Bangura | Coder B – Places and Plan |
-| Alie B. Jalloh | Documentation |
-| Alhaji W. Timbo | Coder C – To be confirmed |
+1. Identifying the project purpose and target users.
+2. Gathering informal feedback from friends, classmates, family and potential users.
+3. Planning the website structure and navigation.
+4. Creating low-fidelity wireframes.
+5. Designing the interface using Figma.
+6. Developing the website.
+7. Testing and improving its functionality.
+8. Publishing the website using GitHub Pages.
 
-## Lessons Learned
+Wireframes
+
+"Website Wireframes" (docs/screenshots/wireframes.png)
+
+UI Designs
+
+"Website UI Designs" (docs/screenshots/ui-design.png)
+
+🛠️ Technologies Used
+
+Technology| Purpose
+HTML5| Website structure
+CSS3| Styling and responsive layouts
+JavaScript| Interactive functionality
+Figma| Wireframes and UI design
+GitHub| Version control and collaboration
+GitHub Pages| Website hosting
+
+🧪 Testing
+
+Testing included browser checks, mobile responsiveness, navigation, destination filtering and storage behaviour.
+
+A successful contact-form test was confirmed through a Formspree email notification.
+
+The website was also checked at a mobile width of 375 pixels, with attention to keyboard navigation, skip links and visible focus styles.
+
+Further testing and content review remain part of the project's ongoing development.
+
+👥 Our Team
+
+Team Member| Responsibility
+Rashidatu A. M. Kamara| UI/UX Designer
+Francess E. Blanshard| Coder A – Home and About
+Ibrahim O. Bangura| Coder B – Places and Plan
+Alie B. Jalloh| Documentation
+Alhaji W. Timbo| Coder C – Contact and integration
+
+Team responsibilities should be confirmed by the members before final submission.
+
+📚 Lessons Learned
 
 - Read existing code before making changes.
-- Keep shared information organised in one data file.
-- Choose technologies that suit the project.
+- Keep shared destination information organised in one data file.
+- Choose technologies that fit the project's needs.
 - Test the website in real browsers.
-- Consider mobile users and accessibility.
-- Keep destination information accurate and up to date.
+- Consider mobile users and accessibility from the beginning.
+- Keep travel information accurate and acknowledge its limitations.
 - Document team contributions throughout development.
 
-## Future Improvements
+🚀 Future Improvements
 
 - Add more destinations across Sierra Leone.
 - Include real destination photographs.
 - Have local experts review destination information.
-- Improve the website based on visitor feedback.
-- Continue testing and improving mobile usability.
+- Improve the website using visitor feedback.
+- Continue improving mobile usability.
 
-## Important Travel Information
+📱 Scan to Explore
+
+Live Website
+
+"Website QR Code" (docs/screenshots/website-qr.png)
+
+GitHub Repository
+
+"GitHub QR Code" (docs/screenshots/github-qr.png)
+
+⚠️ Travel Information
 
 Destination details may change. Visitors should confirm current information with local sources before travelling.
 
-## Acknowledgements
+🙌 Acknowledgements
 
-This project was developed as a collaborative team project using HTML, CSS, JavaScript, Figma and GitHub.
+Salone Travel Planner was developed as a collaborative project using HTML, CSS, JavaScript, Figma and GitHub.
 
 Thank you for exploring Salone Travel Planner!
