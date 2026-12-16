@@ -683,20 +683,5 @@ h3 {
     vertical-align: middle;
     box-shadow: 0 0 6px 2px rgba(242, 140, 40, 0.55);
 
-    @keyframes dotGlow {
-
-      0%,
-      100% {
-        box-shadow: 0 0 5px 1px rgba(242, 140, 40, 0.35);
-      }
-
-      50% {
-        box-shadow: 0 0 9px 3px rgba(242, 140, 40, 0.65);
-      }
-    }
-
-    .dot {
-      animation: dotGlow 2.5s ease-in-out infinite;
-    }
   }
 }
