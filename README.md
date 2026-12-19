@@ -26,24 +26,28 @@ The website has five main pages:
 Add screenshots of the actual working website below.
 
 Home Page
-
-"Home Page" (docs/screenshots/home.png)
+<img width="1920" height="2325" alt="home" src="https://github.com/user-attachments/assets/27b7c4f9-8d38-4421-86fc-376bddff4922" />
 
 Places Page
+<img width="1920" height="1464" alt="places" src="https://github.com/user-attachments/assets/fe9146d5-ba5a-41f6-b57a-da4a2c6fb44f" />
 
-"Places Page" (docs/screenshots/places.png)
+
 
 Trip Planner
+<img width="1920" height="1387" alt="plan" src="https://github.com/user-attachments/assets/fa4b2333-804d-49fe-8040-af72c84f6e6a" />
 
-"Plan Page" (docs/screenshots/plan.png)
+
 
 About Page
 
-"About Page" (docs/screenshots/about.png)
+<img width="1920" height="2608" alt="about" src="https://github.com/user-attachments/assets/b0604564-6aa5-4555-9613-da8b40eb55fd" />
+
+
 
 Contact Page
+<img width="1920" height="1365" alt="contact" src="https://github.com/user-attachments/assets/11e6ebd1-47ce-4ee0-a429-a230d509710a" />
 
-"Contact Page" (docs/screenshots/contact.png)
+
 
 ⭐ Key Features
 
@@ -71,11 +75,13 @@ The project followed a user-centred design and development process:
 
 Wireframes
 
-"Website Wireframes" (docs/screenshots/wireframes.png)
+<img width="1179" height="601" alt="wireframes" src="https://github.com/user-attachments/assets/b685e43f-f77a-46f9-8b4d-8750b0819eda" />
+
 
 UI Designs
 
-"Website UI Designs" (docs/screenshots/ui-design.png)
+<img width="1600" height="779" alt="ui-designs" src="https://github.com/user-attachments/assets/7881e975-681e-4ebc-8b5c-dac20da4c264" />
+
 
 🛠️ Technologies Used
 
@@ -130,11 +136,13 @@ Team responsibilities should be confirmed by the members before final submission
 
 Live Website
 
-"Website QR Code" (docs/screenshots/website-qr.png)
+<img width="980" height="980" alt="website-qr" src="https://github.com/user-attachments/assets/11099752-b006-4edf-ad0d-a85e22af02cf" />
+
 
 GitHub Repository
 
-"GitHub QR Code" (docs/screenshots/github-qr.png)
+<img width="980" height="980" alt="github-qr" src="https://github.com/user-attachments/assets/86319bfa-1f1a-4e62-918b-be824ccab0fe" />
+
 
 ⚠️ Travel Information
 
